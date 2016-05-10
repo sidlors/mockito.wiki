@@ -1,13 +1,5 @@
-###Welcome to the mockito wiki!
+##Welcome to the mockito/jUnit
 
-
-2. JUnit Framework
-   2.1 Overview
-   2.2 Define a test in JUnit     
-   2.3 Test Steps
-   2.4 API
-
- 
 
 JUnit (junit.org) in version 4.x is a test framework and open source software for the Java programming language. it uses annotations to identify methods to specify a test.
 
@@ -21,7 +13,7 @@ The framework creates the relationship between two processes: development and te
 
 JUnit is known as a standard for unit testing in Java and is included in many testing products which extend or are based on JUnit. The framework is not included in JDK, but many IDEs have built-in support for JUnit.
 
-2.1 Overview
+###2.1 Overview
 
 JUnit is simple to use and increases confidence in the correctness of the code. It can improve the design of the tested class because it makes more clear about how the objects are actually used.
 
@@ -29,7 +21,7 @@ Classes or methods are tested in isolation, although they do not function in iso
 
 Classical testing (print statements for test output) and debugging are eliminated and first class objects are created. Tests become reusable and extendable.
 
-2.2 Define a test in JUnit     
+###2.2 Define a test in JUnit     
 
 A JUnit test is represented by a method contained in a class used only with the scope of testing.
 
@@ -87,7 +79,7 @@ t is recommended that the test class should have the “Test” suffix in their 
 
 The name of the test class should also explain what the test does in order to know the test scope without reading the implementation.
 
-2.3 Test Steps
+###2.3 Test Steps
 
 General test steps
 
@@ -99,13 +91,10 @@ The test methods are put into the TestCase in order to share the fixture code. T
 
  The general test steps in Junit testing are:
 
-1.Setup
-
-2. Exercise
-
-3. Verify
-
-4. Teardown
+1. Setup
+1. Exercise
+1. Verify
+1. Teardown
 
 TestCase lifecycle can be represented by the following diagram:
 
@@ -114,9 +103,7 @@ TestCase lifecycle can be represented by the following diagram:
 In JUnit 4.x the methods setup() and tearDown() have been replaced by annotations:
 
 setup()-@Before
-
 tearDown() - @After
-
 testXYZ() - @Test
 
 The extending of the TestCase class is no longer necessary beginning with this version.
@@ -149,7 +136,7 @@ For example, from Spring 3.0 reference documentation:
 
 In general the latest stable release of a framework should be used when starting with a new project.
 
-2.4 API
+###2.4 API
 
 The unit contains more packages, but the most important is garnet.framework because it contains all the core classes.
 
