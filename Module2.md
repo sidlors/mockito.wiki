@@ -1,9 +1,9 @@
 ##JUnit Core-Objects
 
-  4.1 Annotations
-  4.2 Assert statements
-  4.3 Test Case
-  4.4 Test Execution order
+*   4.1 Annotations
+*   4.2 Assert statements
+*   4.3 Test Case
+*   4.4 Test Execution order
 
 
 ###4.1 Annotations   
