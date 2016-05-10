@@ -218,3 +218,25 @@ Methods of Test Result:
 |void startTest(Test test)|Informs the result that a test will be started|
 |void stop()|Marks that the test run should stop.|
 
+TestSuite is used for the purpose of grouping and invocation. It groups test classes from the same package.
+
+TestSuite is a container used to group tests to build test cycles:
+
+smoke tests
+integration tests
+separate fast/slow tests.
+TestSuite can be nested.
+
+Methods of the TestSuite
+
+|Method|Meaning|
+|---|---|
+|addTest(Test test)|the method adds a test to suite|
+|void addTestSuite(Class<? Extends TestCase> testClass)|adds tests of a class to the suite|
+|int countTestCases()|counts the number of test cases run by the suite|
+|String getName()|returns the name of the suite.|
+|void run(TestResult result)|runs the tests and gathers their results in TestResult.|
+|void setName(String name)|sets the name of the suite.|
+|Test testAt(int index)|returns the test at the given index|
+|int testCount()|returns the number of tests in this suite|
+|Static Test warning(String message)|returns a test which will fail and log a warning message.|
